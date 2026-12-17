@@ -1,6 +1,6 @@
 {
- "name": "슛아웃 SHOOTOUT",
- "short_name": "슛아웃",
+ "name": "SHOOTOUT",
+ "short_name": "SHOOTOUT",
  "id": "./",
  "start_url": "./",
  "scope": "./",
@@ -8,7 +8,7 @@
  "orientation": "portrait",
  "background_color": "#070a10",
  "theme_color": "#0b1017",
- "lang": "ko",
+ "lang": "en",
  "icons": [
   {
    "src": "icon-192.png",
