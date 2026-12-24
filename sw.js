@@ -1,5 +1,5 @@
 const PREFIX = 'shootout:' + self.registration.scope + ':';
-const C = PREFIX + '450922010620';
+const C = PREFIX + 'e9c822dd3d44';
 const FILES = ['./', './index.html', './manifest.webmanifest', './icon-192.png', './icon-512.png', './icon-maskable-512.png', './apple-touch-icon.png'];
 self.addEventListener('install', (e) => {
   const files = FILES.map(path => new Request(new URL(path, self.registration.scope), { cache: 'reload' }));
