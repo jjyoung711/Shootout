@@ -5,7 +5,26 @@
     <meta name="viewport" content="width=device-width, initial-scale=1, maximum-scale=1, user-scalable=no, viewport-fit=cover" />
     <title>SHOOTOUT · Mini Hockey</title>
     <meta name="claude:search" content="SHOOTOUT is a portrait 3D ice hockey game. Create your player, sign with one of five fictional teams, train, sign free agents and climb four leagues, with joystick, shoot, pass, dash and deke controls. Hockey game, ice hockey." />
-    <link rel="icon" href="data:," />
+    <template id="app-links"><link rel="manifest" href="manifest.webmanifest?v=d894031f7ca3" />
+    <link rel="icon" href="icon-192.png?v=d894031f7ca3" />
+    <link rel="apple-touch-icon" href="apple-touch-icon.png?v=d894031f7ca3" /></template>
+    <script>
+      (() => {
+        const links = document.getElementById('app-links');
+        const attach = () => links.replaceWith(links.content);
+        const sw = navigator.serviceWorker;
+        if (!sw?.controller) return attach();
+        const channel = new MessageChannel();
+        function ready() {
+          sw.removeEventListener('controllerchange', ready);
+          channel.port1.close();
+          attach();
+        }
+        sw.addEventListener('controllerchange', ready);
+        channel.port1.onmessage = ready;
+        sw.controller.postMessage('shootout:install-links', [channel.port2]);
+      })();
+    </script>
     <meta name="apple-mobile-web-app-capable" content="yes" />
     <meta name="mobile-web-app-capable" content="yes" />
     <meta name="apple-mobile-web-app-status-bar-style" content="black-translucent" />
