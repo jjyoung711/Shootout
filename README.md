@@ -1,6 +1,8 @@
 # 슛아웃 SHOOTOUT
 
-[게임 열기](https://jjyoung711.github.io/Shootout/)
+[게임 열기](https://jjyoung711.github.io/Shootout/) · [Google 로그인 화면 열기](https://jjyoung711.github.io/Shootout/open.html?login=1)
+
+내 선수 첫 화면과 홈 오른쪽 위에 **Google 로그인**이 있다. 로그인한 뒤 같은 자리의 **친구 대전**을 눌러 방을 만들고 카카오톡으로 초대 링크를 공유할 수 있다. 초대 링크는 Chrome이나 Safari에서 연다.
 
 홈 화면 아이콘에서 멈추면 설치할 때 쓴 브라우저로 [게임 직접 열기](https://jjyoung711.github.io/Shootout/open.html)를 한 번 실행한다. 인터넷에 연결된 상태로 라커룸까지 들어가면 앱이 업데이트를 확인한다. 선수 기록은 기기에 저장되므로 사이트 데이터를 지우지 않는다.
 
