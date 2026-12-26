@@ -1,1 +1,7 @@
-{}
+{
+  "apiKey": "AIzaSyDxo23_h2S6OKKLMrdqyxlBqasnZcIGkP8",
+  "authDomain": "shootout-1b14d.firebaseapp.com",
+  "projectId": "shootout-1b14d",
+  "appId": "1:176829645610:web:ec5b17c54f962f527cd453",
+  "databaseURL": "https://shootout-1b14d-default-rtdb.asia-southeast1.firebasedatabase.app"
+}
